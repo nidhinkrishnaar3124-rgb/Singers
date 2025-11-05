@@ -5,11 +5,3 @@ name = K. J. Yesudas
 dob = 10 January 1940
 
 no of songs = 80,000
-
-2.
-
-name = K. S. Harisankar
-
-dob = 18 November 1993
-
-no of songs = 146
